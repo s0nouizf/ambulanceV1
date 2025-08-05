@@ -301,7 +301,7 @@ export default function HomePage() {
 
               <div className="text-base md:text-lg text-gray-700 leading-relaxed space-y-3 md:space-y-4 max-w-4xl mx-auto">
                 <p>
-                  Pour tous vos transports en ambulance à Casablanca et tout le Maroc : consultations, urgences,
+                  Pour tous vos transports en ambulance à Casablanca dar bouazza : consultations, urgences,
                   maternité, transport de corps.
                 </p>
                 <p>
@@ -557,7 +557,7 @@ export default function HomePage() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-base md:text-lg">Casablanca et tout le Maroc</p>
+                  <p className="text-base md:text-lg">Dar bouazza . Sidi rehal . Had soualme . Casablanca . Bouskoura</p>
                   <p className="text-gray-600 text-sm md:text-base">Transport sur toutes les distances</p>
                 </CardContent>
               </Card>
